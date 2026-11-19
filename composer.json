@@ -19,10 +19,9 @@
         "cweagans/composer-patches": "^1.7",
         "drupal/address": "^2",
         "drupal/admin_toolbar": "^3.3",
-        "drupal/color": "^1.0",
-        "drupal/core-composer-scaffold": "10.6.3",
-        "drupal/core-project-message": "10.6.3",
-        "drupal/core-recommended": "10.6.3",
+        "drupal/core-composer-scaffold": "^11",
+        "drupal/core-project-message": "^11",
+        "drupal/core-recommended": "^11",
         "drupal/ctools": "^4.1",
         "drupal/devel": "^5.1",
         "drupal/eva": "^3.1",
@@ -32,11 +31,10 @@
         "drupal/media_bulk_upload": "^3.0",
         "drupal/pathauto": "^1.11",
         "drupal/quickedit": "^2",
-        "drupal/rdf": "^2.1",
         "drupal/stable": "^2.1",
         "drupal/token": "^1.16",
         "drupal/twigsuggest": "^2",
-        "drush/drush": "^12.5",
+        "drush/drush": "^13",
         "google/apiclient": "^2.12",
         "mglaman/composer-drupal-lenient": "^1.0"
     },
@@ -52,7 +50,8 @@
             "cweagans/composer-patches": true,
             "drupal/core-composer-scaffold": true,
             "drupal/core-project-message": true,
-            "mglaman/composer-drupal-lenient": true
+            "mglaman/composer-drupal-lenient": true,
+            "symfony/runtime": true
         }
     },
     "extra": {

@@ -1,11 +1,11 @@
-uuid: 98b9db1d-2e28-4fa6-846f-ecd8c3d45a83
+uuid: 9fb840d2-3070-423f-8e66-d0c4a73c23d4
 langcode: en
 status: false
 dependencies:
   module:
     - node
 _core:
-  default_config_hash: fVFfJv_GzBRE-wpRHbfD5a3VjnhbEOXG6lvRd3uaccY
+  default_config_hash: r_A0T3aTqGDwLyvoH7wLps-0PM--RHlS8UsiJe_Ac64
 id: node.search_index
 label: 'Search index'
 description: ''

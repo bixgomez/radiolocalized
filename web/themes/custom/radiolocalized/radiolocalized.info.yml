@@ -3,8 +3,7 @@ type: theme
 description: "A custom Drupal 9/10 theme."
 package: Custom
 base theme: false
-core: 8.x
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^10 || ^11
 
 libraries:
   - radiolocalized/global-styling
