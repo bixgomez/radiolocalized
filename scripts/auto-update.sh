@@ -2,12 +2,16 @@
 #
 # Applies available Composer updates and any resulting database updates.
 #
-# Drupal core is pinned to an exact version in composer.json, so
-# `composer update` changes contrib modules and other libraries only.
+# composer.json requires Drupal core ^11, so `composer update` takes core
+# minor and patch releases along with contrib modules and other libraries.
+# Major core upgrades stay manual.
 #
 # Usage, from an environment that has composer and PHP:
 #   Local (DDEV): ddev exec scripts/auto-update.sh
 #   Server:       /var/www/html/radiolocalized/scripts/auto-update.sh
+#
+# A `composer update --dry-run` runs first. If it fails, or reports nothing to
+# change, the script exits without enabling maintenance mode.
 #
 # If composer.lock is unchanged after the update, the script stops without
 # touching the database. Otherwise it writes a gzipped database dump to
@@ -42,6 +46,20 @@ finish() {
 
 cd "$PROJECT_ROOT"
 log "Starting update run in ${PROJECT_ROOT}"
+
+log "Checking for updates (composer update --dry-run)"
+if ! dry_run_output="$(composer update --dry-run --no-interaction --no-progress 2>&1)"; then
+  printf '%s\n' "$dry_run_output"
+  log "FAILED: composer update --dry-run; maintenance mode not changed"
+  exit 1
+fi
+printf '%s\n' "$dry_run_output"
+
+if grep -q 'Nothing to modify in lock file' <<<"$dry_run_output"; then
+  log "No updates available; maintenance mode not changed"
+  log "Done"
+  exit 0
+fi
 
 was_in_maintenance="$("$DRUSH" maint:get)"
 
