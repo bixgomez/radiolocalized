@@ -1,20 +1,24 @@
 {
   "folders": [
     {
-      "name": "radiolocalized",
-      "path": "../../../../home/bixgomez/dev_assets/site_notes/radiolocalized"
+      "name": "notes",
+      "path": "notes"
     },
     {
-      "name": "radiolocalized",
+      "name": "project root",
       "path": "."
     },
     {
-      "name": "radiolocalized",
-      "path": "web/themes/custom/radiolocalized"
+      "name": "site root",
+      "path": "site"
+    },
+    {
+      "name": "custom theme",
+      "path": "site/web/themes/custom/radiolocalized"
     },
     {
       "name": "song_sheets_import",
-      "path": "web/modules/custom/song_sheets_import"
+      "path": "site/web/modules/custom/song_sheets_import"
     }
   ],
   "settings": {
@@ -30,7 +34,7 @@
         "hostname": "0.0.0.0",
         "port": 9003,
         "pathMappings": {
-          "/var/www/html": "${workspaceFolder}"
+          "/var/www/html": "/Users/gilbert/Sites/ RADIO LOCALIZED/site"
         },
         "preLaunchTask": "DDEV: Enable Xdebug",
         "postDebugTask": "DDEV: Disable Xdebug"
@@ -43,6 +47,9 @@
         "label": "DDEV: Enable Xdebug",
         "type": "shell",
         "command": "ddev xdebug on",
+        "options": {
+          "cwd": "/Users/gilbert/Sites/ RADIO LOCALIZED/site"
+        },
         "presentation": {
           "reveal": "silent",
           "close": true
@@ -52,6 +59,9 @@
         "label": "DDEV: Disable Xdebug",
         "type": "shell",
         "command": "ddev xdebug off",
+        "options": {
+          "cwd": "/Users/gilbert/Sites/ RADIO LOCALIZED/site"
+        },
         "presentation": {
           "reveal": "silent",
           "close": true
