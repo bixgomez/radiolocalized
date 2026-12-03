@@ -10,72 +10,72 @@
 node_modules
 
 # Ignore sensitive information.
-/web/sites/*/services*.yml
-/web/sites/*/settings*.php
+/site/web/sites/*/services*.yml
+/site/web/sites/*/settings*.php
 
 # Ignore defaults.
-/web/sites/default/default.services.yml
-/web/sites/default/default.settings.php
+/site/web/sites/default/default.services.yml
+/site/web/sites/default/default.settings.php
 
 # Ignore paths that may contain user-generated content.
-/web/sites/*/files
-/web/sites/*/private
-/web/sites/*/public
-/web/sites/*/files-public
-/web/sites/*/files-private
+/site/web/sites/*/files
+/site/web/sites/*/private
+/site/web/sites/*/public
+/site/web/sites/*/files-public
+/site/web/sites/*/files-private
 
 # Ignore paths that may contain temporary files
-/web/sites/*/translations
-/web/sites/*/tmp
-/web/sites/*/cache
+/site/web/sites/*/translations
+/site/web/sites/*/tmp
+/site/web/sites/*/cache
 
 # Ignore testing related files
-/web/sites/simpletest
+/site/web/sites/simpletest
 
 # Ignore database files.
 *.sql
 *.sql.gz
 
 # Ignore drupal core (if not versioning drupal sources)
-/web/core
-/web/vendor
-/web/modules/README.txt
-/web/profiles/README.txt
-/web/themes/README.txt
-/web/sites/README.txt
-/web/sites/example.sites.php
-/web/sites/example.settings.local.php
-/web/sites/development.services.yml
-/web/.csslintrc
-/web/.editorconfig
-/web/.eslintignore
-/web/.eslintrc.json
-/web/.gitattributes
-/web/.ht.router.php
-/web/.htaccess
-/web/autoload.php
-/web/example.gitignore
-/web/index.php
-/web/INSTALL.txt
-/web/LICENSE.txt
-/web/README.txt
-/web/robots.txt
-/web/update.php
-/web/web.config
+/site/web/core
+/site/web/vendor
+/site/web/modules/README.txt
+/site/web/profiles/README.txt
+/site/web/themes/README.txt
+/site/web/sites/README.txt
+/site/web/sites/example.sites.php
+/site/web/sites/example.settings.local.php
+/site/web/sites/development.services.yml
+/site/web/.csslintrc
+/site/web/.editorconfig
+/site/web/.eslintignore
+/site/web/.eslintrc.json
+/site/web/.gitattributes
+/site/web/.ht.router.php
+/site/web/.htaccess
+/site/web/autoload.php
+/site/web/example.gitignore
+/site/web/index.php
+/site/web/INSTALL.txt
+/site/web/LICENSE.txt
+/site/web/README.txt
+/site/web/robots.txt
+/site/web/update.php
+/site/web/web.config
 
 # Ignore that pesky vendor directory.
-/vendor
+/site/vendor
 
 # Ignore just the contrib modules, so that custom modules will be versioned.
-/web/modules/contrib
-/files_private
+/site/web/modules/contrib
+/site/files_private
 .vscode
 
 # Ignore private credentials directory
-/private
+/site/private
 
 # Ignore old test-sheets directory (contained Google credentials)
-/web/test-sheets
+/site/web/test-sheets
 
 # In notes and agents, version only Markdown files.
 /notes/**
