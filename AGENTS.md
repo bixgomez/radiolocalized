@@ -10,7 +10,7 @@ Always read and follow that file at the start of each session.
 ## Dev Assets Location
 
 Branch notes and site-specific documentation for radiolocalized are located at:
-`/Users/gilbert/Sites/LINODE/home/bixgomez/dev_assets/site_notes/radiolocalized/`
+`/Users/gilbert/Sites/ RADIO LOCALIZED/notes/`
 
 When doing branch-based development:
 1. Look for a directory matching the branch name in the radiolocalized site_notes folder
@@ -19,8 +19,8 @@ When doing branch-based development:
 4. Log all session activity to the branch-specific markdown file
 
 ## Project Structure
-- Project root: /Users/gilbert/Sites/LINODE/var/www/html/radiolocalized
-- Web root: /Users/gilbert/Sites/LINODE/var/www/html/radiolocalized/web
+- Project root: /Users/gilbert/Sites/ RADIO LOCALIZED
+- Web root: /Users/gilbert/Sites/ RADIO LOCALIZED/web
 - Git repository: Yes
 - Current branch: main
 - Project type: Drupal (composer-based)
