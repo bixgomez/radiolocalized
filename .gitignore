@@ -84,3 +84,13 @@ node_modules
 /agents/**
 !/agents/**/
 !/agents/**/*.md
+
+# In episodes, version only jpg, png, md, txt, and rpp.
+/episodes/**
+!/episodes/**/
+!/episodes/**/*.jpg
+!/episodes/**/*.png
+!/episodes/**/*.md
+!/episodes/**/*.txt
+!/episodes/**/*.rpp
+!/episodes/**/*.RPP
