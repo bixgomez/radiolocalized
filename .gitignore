@@ -76,3 +76,11 @@ node_modules
 
 # Ignore old test-sheets directory (contained Google credentials)
 /web/test-sheets
+
+# In notes and agents, version only Markdown files.
+/notes/**
+!/notes/**/
+!/notes/**/*.md
+/agents/**
+!/agents/**/
+!/agents/**/*.md
