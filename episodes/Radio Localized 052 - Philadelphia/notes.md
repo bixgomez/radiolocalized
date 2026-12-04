@@ -4,7 +4,7 @@
 
 ## 1. Kurt Vile — Philly's been good to me
 
-- Original release: 2026. Track 6 on the album Philadelphia's Been Good to Me, Verve Forecast, released May 29, 2026. Not a single; the singles were Chance to Bleed and Zoom 97.
+- Original release: 2026. Track 6 on the album Philadelphia's Been Good to Me, Verve Records, released May 29, 2026. Not a single; the singles were Chance to Bleed and Zoom 97. The LP credits, Apple Music, and Universal's press release say Verve; Wikipedia lists the Verve Forecast imprint.
 - Recording: The track's liner credits place recording and mixing at Vile's home studio, OKV Central, in Mount Airy, Philadelphia. Additional recording and mixing took place at Mant Sounds in Los Angeles, with Matt Schuessler engineering there and Rob Schnapf credited for mixing. The Athens, Memphis, and Connecticut studios were used on other tracks.
 - References: Wikipedia (Philadelphia's Been Good to Me, citing Stereogum April 7 2026); PhillyVoice April 7 2026; Songfacts; album liner notes via library catalog record; Universal; AllMusic.
 - Source links: [Track 6 liner credits](https://www.musik-sammler.de/release/kurt-vile-philadelphias-been-good-to-me-2-lp-1758277/) · [Studio credits by track](https://musicbrainz.org/release/5fa250a5-0ff3-4239-8ca0-9b832ec22e4c)
@@ -13,7 +13,7 @@
 
 - Original release: March 4, 2008, on the Barrel of Batteries EP (Secretly Canadian), before appearing on Wagonwheel Blues that June. The listed runtimes differ (3:29 on the EP, 3:23 on the album); whether these are different edits or different recordings is unconfirmed. The album's exact June release date differs across listings.
 - Recording: Discogs credits Adam Granduciel as the one who recorded this track. Kurt Vile plays on the album. The label copy mentions Philadelphia, but no specific studio for this track was confirmed.
-- Note: Kurt Vile was a founding member of The War on Drugs alongside Adam Granduciel before leaving around 2009 to pursue his solo career.
+- Note: Kurt Vile was a founding member of The War on Drugs alongside Adam Granduciel before leaving in 2008, shortly after Wagonwheel Blues, to pursue his solo career.
 - References: Bandcamp; Secretly Canadian label page; Discogs (Wagonwheel Blues); Wikipedia.
 - Source links: [Secretly Canadian EP listing](https://secretlycanadian.com/record/barrel-of-batteries/) · [EP runtime](https://thewarondrugs.bandcamp.com/album/barrel-of-batteries) · [Album runtime](https://www.amoeba.com/wagonwheel-blues-lp-the-war-on-drugs/albums/829601/)
 
@@ -65,8 +65,8 @@
 ## 9. Mary Lattimore and Jeff Zeigler — The White Balloon
 
 - Original release: 2014. Track 2 on Slant of Light, Thrill Jockey, catalog THRILL 374. Bandcamp, Apple Music, MusicBrainz, and BOMB give September 23, 2014; Boomkat lists September 17, 2014 for the CD and LP, so the day is not fully agreed. Their first record as a duo.
-- Recording: Album-level. Recorded by Jeff Zeigler in Philadelphia during a snowstorm in early 2014 (Thrill Jockey and Bandcamp label copy). In BOMB, Zeigler says it took two days and the album is the first takes from those two days; Lattimore says she slept in the control room at Jeff's. No studio name is given for this album in the label copy, so Uniform Recording is not confirmed for it.
-- Philadelphia tie: recorded in Philadelphia. BOMB September 3 2014 says both lived in Philly. Wikipedia calls Zeigler a musician, producer, and engineer from Philadelphia whose studio Uniform Recording is in Philadelphia. Wikipedia says Lattimore is originally from Asheville, North Carolina and is now based in Los Angeles; label copy says she received a Pew grant as a member of the Philadelphia arts community. Cover painting by Philadelphia-based artist Becky Suss.
+- Recording: Album-level. Recorded by Jeff Zeigler in Philadelphia during a snowstorm in early 2014 (Thrill Jockey and Bandcamp label copy). In BOMB, Zeigler says it took two days; Lattimore says three of the four songs are second takes and the other is a first take; Lattimore says she slept in the control room at Jeff's. No studio name is given for this album in the label copy, so Uniform Recording is not confirmed for it.
+- Philadelphia tie: recorded in Philadelphia. BOMB September 3 2014 says both lived in Philly. Wikipedia calls Zeigler a musician, producer, and engineer from Philadelphia whose studio Uniform Recording is in Philadelphia. Wikipedia says Lattimore is originally from Asheville, North Carolina and is now based in Los Angeles; she was named a 2014 Pew Fellow (XPN; Pew Center for Arts & Heritage), which the Thrill Jockey label copy does not mention. Cover painting by Philadelphia-based artist Becky Suss.
 - References: Bandcamp album page; Thrill Jockey product page; MusicBrainz release; Apple Music; Boomkat; BOMB Magazine September 3 2014; Wikipedia (Mary Lattimore; Jeff Zeigler).
 - Source links: [Thrill Jockey album notes](https://www.thrilljockey.com/products/slant-of-light) · [Duo interview on the snowstorm sessions](https://bombmagazine.org/articles/2014/09/03/mary-lattimore-jeff-zeigler/)
 
@@ -105,8 +105,8 @@
 ## 14. Hop Along — No Good Al Joad
 
 - Original release: 2012. Track 4 on Get Disowned, Hot Green Records, catalog HGR-004 (US). Bandcamp, MusicBrainz, and Wikipedia (band article and album infobox) say May 5, 2012; the Wikipedia album text says March 2012. Big Scary Monsters released it in the UK/Europe; the 2016 Saddle Creek reissue is not the original.
-- Recording: Album-level. Produced by Joe Reinhart and Hop Along, engineered by Joe Reinhart (Bandcamp). Wikipedia adds mastering by Ryan Schwabe and lists Dominic Angelella on guitar on track 4. Wikipedia says recording stretched over two years; Frances Quinlan recalls racing back to the warehouse to work on it. No studio named.
-- Philadelphia tie: Wikipedia calls Hop Along an indie rock band from Philadelphia, and says Quinlan met Reinhart through the Philadelphia basement show scene. Bandcamp calls it the 2012 debut full-length from Philadelphia's Hop Along. Stereogum (via Wikipedia) calls it a crucial document of early 2010s Philly indie rock. No source here names where it was recorded.
+- Recording: Album-level. Produced by Joe Reinhart and Hop Along, engineered by Joe Reinhart (Bandcamp). Wikipedia adds mastering by Ryan Schwabe and lists Dominic Angelella on guitar on track 4. Wikipedia says recording stretched over two years; Frances Quinlan recalls racing back to the warehouse to work on it. The band's Bandcamp bio says it was made piece by piece over two years at Headroom Studios in North Philadelphia.
+- Philadelphia tie: Wikipedia calls Hop Along an indie rock band from Philadelphia, and says Quinlan met Reinhart through the Philadelphia basement show scene. Bandcamp calls it the 2012 debut full-length from Philadelphia's Hop Along. Stereogum (via Wikipedia) calls it a crucial document of early 2010s Philly indie rock. Recorded at Headroom Studios in North Philadelphia (Bandcamp bio).
 - References: Bandcamp album page; MusicBrainz releases; Wikipedia (Get Disowned; Hop Along, citing Pitchfork and Stereogum).
 - Source links: [Artist’s album credits](https://hopalong.bandcamp.com/album/get-disowned)
 
